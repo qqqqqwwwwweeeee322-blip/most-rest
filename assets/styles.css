@@ -220,6 +220,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   background: linear-gradient(180deg, rgba(25, 13, 8, .55) 0%, rgba(25, 13, 8, .28) 40%, rgba(25, 13, 8, .72) 100%);
 }
 .hero__content { position: relative; z-index: 1; padding: calc(var(--header-h) + 30px) 20px 40px; }
+.hero__logo { display: block; width: 120px; height: 82px; object-fit: contain; margin: 0 auto 14px; }
 .hero__eyebrow {
   margin: 0 0 10px;
   font-family: var(--sans);
@@ -886,6 +887,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   .hero__contacts { gap: 6px 20px; padding: 20px 16px 26px; flex-direction: column; font-size: 12px; }
   .hero--compact { min-height: 0; padding-top: calc(var(--header-h) + 4px); }
   .hero--compact .hero__title { font-size: clamp(32px, 9vw, 58px); }
+  .hero__logo { width: 92px; height: 64px; margin-bottom: 10px; }
   .hero--compact .hero__contacts { gap: 8px 16px; padding: 8px 16px 20px; flex-direction: row; font-size: 12px; }
   .hero--compact + .menu-section { padding-top: 34px; }
 
