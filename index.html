@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#b7410e">
+  <meta name="description" content="Семейное пространство - Мост — меню, заказ и контакты.">
+  <title>Семейное пространство - Мост — ресторан</title>
+
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Commissioner:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Семейное пространство - Мост — наверх">
+        <img class="brand__mark" src="assets/logo.svg" alt="" width="34" height="34">
+        <span class="brand__name">Семейное пространство - Мост</span>
+      </a>
+
+      <nav class="cat-nav" aria-label="Разделы меню">
+        <ul class="cat-nav__list" id="catNavList"></ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" id="headerPhone" href="tel:"></a>
+        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ШАПКА-ЛИД (без видео и пустого поля; меню сразу ниже) ================= -->
+    <section class="hero hero--compact" id="top">
+      <div class="hero__bg" id="heroBg" hidden></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow" id="heroEyebrow">ресторан</p>
+        <h1 class="hero__title" id="heroTitle">Семейное пространство - Мост</h1>
+        <p class="hero__subtitle" id="heroSubtitle">Вкус, который соединяет</p>
+        <div class="hero__actions">
+          <a class="hero__cta" href="#menu">
+            <span>Смотреть меню</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v15m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="hero__cta hero__cta--catalog" id="heroCatalog" href="#" target="_blank" rel="noopener" hidden>
+            <span>Каталог в WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__contacts" id="heroContacts"></div>
+    </section>
+
+    <!-- ================= МЕНЮ ================= -->
+    <section class="menu-section" id="menu">
+      <div class="menu-intro">
+        <span class="menu-intro__label">Наше меню</span>
+        <h2 class="menu-intro__title">Выберите что-нибудь вкусное</h2>
+        <p class="menu-intro__text">Все блюда готовим свежими. Добавьте понравившееся в корзину — мы соберём заказ.</p>
+      </div>
+      <div class="trust-strip" aria-label="Преимущества">
+        <span><strong>95</strong> позиций в меню</span>
+        <span><strong>3 км</strong> радиус доставки</span>
+        <span><strong>от 800 ₽</strong> бесплатная доставка</span>
+      </div>
+      <div id="menuRoot"></div>
+    </section>
+  </main>
+
+  <!-- ================= ФУТЕР ================= -->
+  <footer class="footer">
+    <div class="footer__card">
+      <div class="footer__top">
+        <img class="footer__logo" src="assets/logo.svg" alt="" width="56" height="56">
+        <p class="footer__brand">Семейное пространство - Мост</p>
+        <p class="footer__tagline">Вкус, который соединяет</p>
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h3>Контакты</h3>
+          <p id="footerAddress"></p>
+          <p><a id="footerPhone" href="tel:"></a></p>
+          <p id="footerHours"></p>
+        </div>
+        <div class="footer__col">
+          <h3>Меню</h3>
+          <div class="footer__links" id="footerLinks"></div>
+        </div>
+        <div class="footer__col">
+          <h3>Мы в соцсетях</h3>
+          <div class="footer__socials" id="footerSocials"></div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span id="footerCopyright"></span>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= ПЛАВАЮЩАЯ КНОПКА КОРЗИНЫ ================= -->
+  <button class="cart-fab" id="cartFab" type="button" aria-label="Открыть корзину">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Zm3 0V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="cart-fab__label">Корзина</span>
+    <span class="cart-fab__count" id="cartCount" hidden>0</span>
+    <span class="cart-fab__sum" id="cartSum"></span>
+  </button>
+
+  <!-- ================= МОБИЛЬНОЕ МЕНЮ ================= -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__head">
+      <img src="assets/logo.svg" alt="" width="38" height="38">
+      <button class="icon-btn" id="mobileClose" type="button" aria-label="Закрыть меню">×</button>
+    </div>
+    <div class="mobile-menu__body">
+      <h3>Меню</h3>
+      <ul class="mobile-menu__nav" id="mobileNav"></ul>
+      <h3>Контакты</h3>
+      <div class="mobile-menu__contacts" id="mobileContacts"></div>
+      <h3>Мы в соцсетях</h3>
+      <div class="footer__socials footer__socials--light" id="mobileSocials"></div>
+    </div>
+  </div>
+
+  <!-- ================= КАРТОЧКА БЛЮДА ================= -->
+  <div class="detail" id="detail" aria-hidden="true">
+    <div class="detail__backdrop" data-close="detail"></div>
+    <div class="detail__panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <div class="detail__bar">
+        <img src="assets/logo.svg" alt="" width="32" height="32">
+        <button class="icon-btn" type="button" data-close="detail" aria-label="Закрыть">×</button>
+      </div>
+      <div class="detail__content">
+        <div class="detail__image"><img id="detailImage" src="" alt=""></div>
+        <div class="detail__info">
+          <p class="detail__category" id="detailCategory"></p>
+          <h2 class="detail__title" id="detailTitle"></h2>
+          <p class="detail__desc" id="detailDesc"></p>
+          <div class="detail__bottom">
+            <p class="detail__price" id="detailPrice"></p>
+            <button class="btn btn--primary" id="detailAdd" type="button">В корзину</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= КОРЗИНА / ОФОРМЛЕНИЕ ================= -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close="drawer"></div>
+    <div class="drawer__panel" id="drawerPanel" data-view="cart" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer__head">
+        <button class="drawer__back" id="drawerBack" type="button" hidden>← Назад</button>
+        <h2 id="drawerTitle">Корзина</h2>
+        <button class="icon-btn" type="button" data-close="drawer" aria-label="Закрыть корзину">×</button>
+      </div>
+
+      <!-- Корзина -->
+      <div class="drawer__view drawer__view--cart" data-view="cart">
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-summary">
+          <div class="summary-row"><span>Блюда</span><span id="cartItemsSum">0 ₽</span></div>
+          <div class="summary-row summary-row--total"><span>Итого</span><span id="cartTotal">0 ₽</span></div>
+          <p class="summary-note" id="cartDeliveryNote">Доставка в радиусе 3 км. От 800 ₽ — бесплатно; ниже 800 ₽ — по тарифу такси.</p>
+          <button class="btn btn--primary" id="toCheckout" type="button" disabled>Оформить заказ</button>
+        </div>
+      </div>
+
+      <!-- Оформление -->
+      <form class="drawer__view drawer__view--checkout" data-view="checkout" id="checkoutForm" novalidate>
+        <div class="checkout-body">
+          <p class="field-label">Способ получения</p>
+          <div class="choice-group" id="deliveryChoices">
+            <label class="choice"><input type="radio" name="delivery" value="pickup" checked><span>Самовывоз</span></label>
+            <label class="choice"><input type="radio" name="delivery" value="delivery"><span>Доставка</span></label>
+          </div>
+
+          <label class="field" id="addressField" hidden>
+            <span class="field-label field-label--required">Адрес доставки</span>
+            <input type="text" name="address" id="addressInput" placeholder="Улица, дом, квартира" autocomplete="street-address">
+          </label>
+
+          <label class="field">
+            <span class="field-label field-label--required">Ваше имя</span>
+            <input type="text" name="name" id="nameInput" placeholder="Как к вам обращаться" autocomplete="name">
+          </label>
+
+          <label class="field">
+            <span class="field-label field-label--required">Телефон</span>
+            <input type="tel" name="phone" id="phoneInput" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+          </label>
+
+          <label class="field">
+            <span class="field-label">Время</span>
+            <input type="text" name="time" placeholder="Например, сегодня в 19:00">
+          </label>
+
+          <label class="field">
+            <span class="field-label">Комментарий</span>
+            <textarea name="comment" rows="3" placeholder="Пожелания к заказу"></textarea>
+          </label>
+
+          <div class="checkout-total">
+            <span>Итого к оплате</span>
+            <strong id="checkoutTotal">0 ₽</strong>
+          </div>
+          <p class="delivery-note" id="checkoutDeliveryNote">Доставка в радиусе 3 км. От 800 ₽ — бесплатно; ниже 800 ₽ — по тарифу такси.</p>
+          <p class="checkout-error" id="checkoutError" hidden></p>
+        </div>
+        <div class="checkout-actions">
+          <button class="btn btn--primary" type="submit">Отправить заказ</button>
+          <p class="checkout-hint">Оплата не проводится на сайте. Оператор свяжется с вами для подтверждения и оплаты.</p>
+        </div>
+      </form>
+
+      <!-- Успех -->
+      <div class="drawer__view drawer__view--success" data-view="success">
+        <div class="success">
+          <div class="success__mark">✓</div>
+          <h3>Заказ принят!</h3>
+          <p id="successNote">Оператор свяжется с вами. Оплата не проводится на сайте.</p>
+          <ul class="success__list" id="successList"></ul>
+          <a class="btn btn--primary" id="successWhatsapp" href="#" target="_blank" rel="noopener" hidden>Дублировать в WhatsApp</a>
+          <button class="btn btn--ghost" id="successClose" type="button">Вернуться в меню</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

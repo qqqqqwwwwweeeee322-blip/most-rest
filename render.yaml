@@ -1,0 +1,46 @@
+services:
+  - type: web
+    name: most-rest
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: ""
+    startCommand: "node server.mjs"
+    healthCheckPath: /api/iiko/status
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: "22"
+      - key: IIKO_API_BASE
+        value: https://api-ru.iiko.services
+      - key: IIKO_API_LOGIN
+        sync: false
+      - key: IIKO_APP_ID
+        sync: false
+      - key: IIKO_CLIENT_SECRET
+        sync: false
+      - key: IIKO_ORGANIZATION_ID
+        sync: false
+      - key: IIKO_TERMINAL_GROUP_ID
+        sync: false
+      - key: IIKO_DELIVERY_ORDER_TYPE_ID
+        sync: false
+      - key: IIKO_PICKUP_ORDER_TYPE_ID
+        sync: false
+      - key: IIKO_ORDER_SERVICE_TYPE
+        value: DeliveryByCourier
+      - key: IIKO_MENU_ID
+        value: "88493"
+      - key: IIKO_PAYMENT_TYPE_ID
+        sync: false
+      - key: IIKO_ADDRESS_FORMAT_TYPE
+        sync: false
+      - key: IIKO_SOURCE_KEY
+        sync: false
+      - key: IIKO_CREATE_ORDERS
+        value: "1"
+      - key: PAYMENT_MODE
+        value: none
+      - key: SBERBANK_DRY_RUN
+        value: "1"

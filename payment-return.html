@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оплата — Семейное пространство - Мост</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="menu-section" style="min-height:70vh;display:grid;place-items:center">
+    <section class="success" style="width:min(560px,100%)">
+      <div class="success__mark">₽</div>
+      <h1>Проверяем оплату…</h1>
+      <p id="status">Не закрывайте страницу. Статус подтверждается серверным запросом к Сбербанку.</p>
+      <ul class="success__list" id="details"></ul>
+      <a class="btn btn--ghost" href="/">Вернуться в меню</a>
+    </section>
+  </main>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const payload = {
+      orderNumber: params.get('orderNumber') || params.get('order_number') || params.get('orderId') || params.get('mdOrder') || '',
+      orderId: params.get('orderId') || params.get('mdOrder') || ''
+    };
+    fetch('/api/payments/sberbank/sync', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(r => r.json().then(data => ({ ok: r.ok, data }))).then(({ ok, data }) => {
+      const status = document.getElementById('status');
+      const details = document.getElementById('details');
+      if (ok && data.paid) {
+        status.textContent = data.iikoStatus === 'sent' ? 'Оплата подтверждена, заказ пробит в iiko.' : 'Оплата подтверждена. iiko-пробитие в dry-run / не завершено.';
+        details.innerHTML = '<li><span>orderNumber</span><span>' + (data.orderNumber || payload.orderNumber || '') + '</span></li>';
+      } else {
+        status.textContent = (data && (data.error || data.message)) || 'Оплата не подтверждена. Заказ в iiko не пробивается.';
+        details.textContent = '';
+      }
+    }).catch(() => {
+      document.getElementById('status').textContent = 'Не удалось проверить статус. Не считайте оплату подтверждённой.';
+    });
+  </script>
+</body>
+</html>

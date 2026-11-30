@@ -1,0 +1,2867 @@
+{
+  "id": "88493",
+  "name": "Меню Суши мост",
+  "products": [
+    {
+      "sku": "00073",
+      "id": "8b96a4b3-9758-4731-ac59-637c57c37f29",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00074",
+      "id": "69a5ae9d-5afb-4a84-ae30-8c75bfb04146",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00117",
+      "id": "4ed2ae84-1b2a-4e9a-80d5-336c87284306",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00075",
+      "id": "5b82f5f9-78e3-4d2b-8bc8-9938ad717b8f",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00023",
+      "id": "38901896-f5d1-40b8-b7dc-bb4d925c1be0",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00048",
+      "id": "4439a604-5c4e-4bcc-a451-65cee116822e",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17590",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00047",
+      "id": "e7912fae-e9c9-426c-92f3-8cb2a20e34c2",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17590",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00049",
+      "id": "140208b0-d7b6-4549-8a9d-703d701342b8",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17590",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00032",
+      "id": "6fcc80b6-ddd9-4b39-93ec-f0b1a49193d9",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a1759a",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00033",
+      "id": "4fe591a9-5bd1-40cf-abc3-35a862c5d950",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a1759a",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00093",
+      "id": "cca7f288-8796-4d25-b532-edd968058d4b",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00029",
+      "id": "6b654255-87bc-4e7f-a54b-416fd4b703bb",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175a2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00031",
+      "id": "02e86e82-541d-4b1b-9167-a2231c15d278",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175a2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00111",
+      "id": "9549e88d-274d-4bff-88a7-0ad87531449a",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00030",
+      "id": "165c3efb-0f90-4621-b6ac-eff15d221579",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175a2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00024",
+      "id": "8ab9d649-1866-420f-8b99-26030cf58ca0",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00076",
+      "id": "9360d4af-dbf5-4c4b-816b-91c72cfcca83",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00106",
+      "id": "c0a9695b-6705-46d7-b0b4-e19e577489a7",
+      "type": "SERVICE",
+      "measureUnit": "шт",
+      "paymentSubjectCode": "4",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00094",
+      "id": "13dde1cd-7cbf-4e4b-bb47-75bc2e42cdbc",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00103",
+      "id": "b5792ba8-6dd5-44c8-818b-302f95fb0879",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00038",
+      "id": "8d5f183e-3503-40e2-8f38-6fc5b842411d",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a1763f",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00037",
+      "id": "7e62e0cb-59c8-44f4-83bc-bd3b6e63e9cb",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a1763f",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00126",
+      "id": "7fb329cb-ace1-4cf1-86ce-00e886da35e2",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00125",
+      "id": "a139cc70-000e-4db2-ab91-288791ceed51",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00115",
+      "id": "60253d8e-e780-401f-be3b-40d236e23b63",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00116",
+      "id": "9c4d7779-aa94-4eae-9f28-6d1d4f1d1902",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00114",
+      "id": "bc7c602e-a3ad-4323-852e-3c5e141f84c9",
+      "type": "GOODS",
+      "measureUnit": "шт",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00113",
+      "id": "a013fa45-82d6-4374-9a38-a2891135ec66",
+      "type": "GOODS",
+      "measureUnit": "шт",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00077",
+      "id": "ba320d04-b371-449f-af01-87d54e80dfe8",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00079",
+      "id": "19fa037e-937d-4fed-9dc0-94a66d6cc690",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00078",
+      "id": "5340c017-4800-4de7-9def-8f5fd07011f8",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00124",
+      "id": "7b5e0f52-e73f-4688-9d98-f18f264c3623",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00127",
+      "id": "8eb2f149-189b-449c-bfb1-10dfeb8014bc",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00080",
+      "id": "3a2fe536-ba9b-4ea9-b77c-ccb4d54880fc",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00081",
+      "id": "8a8d6b1e-ca7d-4607-be6e-b3c672df9893",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00039",
+      "id": "c243fc8b-e54f-4e26-8c67-3ba1f7c13078",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a1763f",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00108",
+      "id": "c47c3df2-0480-48f2-b327-26d2c1a20e17",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00109",
+      "id": "596b004e-8116-48e7-b184-2cd4bb0068f1",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00110",
+      "id": "fad25edb-11df-4dcc-88bf-350c0a33c378",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00082",
+      "id": "57e0426f-b279-406d-b1b6-4ae76fe71b95",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00083",
+      "id": "290a2d2c-9a3b-447b-ab45-a5b2383bea17",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00084",
+      "id": "4e7c5162-174d-460d-a616-e468e8aa5895",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00040",
+      "id": "424e34a5-2076-490d-a79a-72975aa9fcbe",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a1763f",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00085",
+      "id": "e9739da2-94c0-40df-a752-b9a3aeb9a1ce",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00086",
+      "id": "0fe3de7b-f511-4e4c-86a3-4c01a9daf828",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00087",
+      "id": "02144571-9e15-4dca-bad9-936805a437ed",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00001",
+      "id": "5b08a4c4-2453-a7f6-4275-4db8016a2e1f",
+      "type": "SERVICE",
+      "measureUnit": "шт",
+      "paymentSubjectCode": "4",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00002",
+      "id": "57cf4be9-739b-f21e-7d7d-31f595445ccf",
+      "type": "SERVICE",
+      "measureUnit": "шт",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00044",
+      "id": "a780bfed-d785-4419-be50-8df9c1abffab",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00088",
+      "id": "b2663aef-dd43-4803-9877-917cdb7123a9",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00022",
+      "id": "a2ad271f-59c9-4002-beb6-59efb79e2fd5",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00089",
+      "id": "48cae714-f696-48c3-998b-b9c5826fa7e8",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00090",
+      "id": "0b972382-1ce0-4852-b58e-c489ea2ebffb",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00072",
+      "id": "25f6ed1f-58c2-4ce9-a9e4-bcfc14d93b95",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00105",
+      "id": "2b2c0658-44dc-40d5-a760-43afd8076be5",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00067",
+      "id": "d6741b53-419f-4eb3-a747-f9d227d657de",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00060",
+      "id": "d87dd48e-0ec4-41f6-a5d8-9fd7cc758906",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00066",
+      "id": "e10df0a6-48f8-463a-91ee-5c1972fa3d4b",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00059",
+      "id": "e65e355c-81d6-4813-a0df-442990af0c37",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00061",
+      "id": "eefa7f63-79fa-46fd-95b5-2e97690c6336",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00056",
+      "id": "dc204347-71ac-4cf1-bd97-bcef3e3608e8",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00119",
+      "id": "8f8c6b03-c253-48b9-abad-6de38c2ce105",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00120",
+      "id": "7e92a1a1-62fc-4726-b7ae-0b4266ee47a5",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00068",
+      "id": "0d579b90-ba06-4e1f-b03b-6f34390e2352",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00063",
+      "id": "262a974a-d4a6-4bfd-bc1a-2efdfedd8774",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00071",
+      "id": "254a9556-8fbc-4763-a9f9-715d358584f2",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00065",
+      "id": "19982c3f-3422-443c-9775-c80803bbf02c",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00057",
+      "id": "7fcfd4e8-d85c-4640-9ba5-f6e3cbdcc8e6",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00064",
+      "id": "278848fa-dd62-4887-833e-4c31c7ab3960",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00118",
+      "id": "6c883502-3e78-4d7c-97af-cd8a92f04296",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00062",
+      "id": "02dd5996-9fda-4e72-a37e-6ee092a72703",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00058",
+      "id": "a6fcd44f-00a8-4f02-a21a-261da1eb2454",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00070",
+      "id": "5e0e5aa9-938f-491f-90e6-ea4412f4aa77",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00069",
+      "id": "f6025eb3-db8e-4bed-b993-32dab011355a",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175fc",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00010",
+      "id": "8d651df7-82b5-4809-bb9c-a7b331aefbe0",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00014",
+      "id": "00d3dbf3-800f-4f49-bda5-3ce2f629e345",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00013",
+      "id": "b0c703c7-c7e8-4b01-9e39-028ee138bdb7",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00021",
+      "id": "fba198e8-ac4b-4033-8edd-632e0ceb2287",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00019",
+      "id": "3f9a83b3-8284-4981-8083-3a1a8c3b421c",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00018",
+      "id": "ccb264d0-53d4-430b-b6ce-c01f38c664e5",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00123",
+      "id": "949496a0-e331-47f8-ac81-170ed7263966",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00025",
+      "id": "bb4cd53e-238e-4502-b708-b39456db6bb7",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00122",
+      "id": "9d6b44b0-62e9-449c-921b-649e519a6754",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00011",
+      "id": "685468c5-3f0e-4f29-992a-f15008bcea64",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00005",
+      "id": "60c619a3-6710-4903-9516-5724e099daf0",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00006",
+      "id": "818361e1-dda6-4838-aa7b-7293309f5e50",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00009",
+      "id": "17eec422-c9ef-4795-964b-abf6e8244e2e",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00003",
+      "id": "02ab1581-b828-4a04-ab5c-64c889d1626d",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00104",
+      "id": "dda46d2a-82e6-4fcd-83ab-cf4d57b55b7b",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00015",
+      "id": "e0db6f05-4187-4f13-8010-ed133d74a050",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00004",
+      "id": "34437af3-9c99-4ab2-a288-d5043ce271b7",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00008",
+      "id": "0c2ea25c-a1b1-4d7a-86c1-fadb3e1cd062",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00012",
+      "id": "f0890e42-dcc1-4db6-a245-9ff916423aff",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00017",
+      "id": "69c20b46-a73e-4994-b5b4-9eb844a15af9",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00016",
+      "id": "3443ba5d-ee00-41d2-85d9-1119b07ab1e4",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00020",
+      "id": "1dc704e9-0d14-4c74-93f3-0ad8033cba9e",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175ac",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00091",
+      "id": "ec521993-9625-4e9d-b647-13f09c577dcc",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00052",
+      "id": "62f14470-ccfb-4051-9a9b-554228d62352",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17625",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00053",
+      "id": "1673390c-fc02-4a42-9b9e-70b11f88aea7",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17625",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00054",
+      "id": "b5958cca-f245-491e-bba8-e99f5f0d4290",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17625",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00051",
+      "id": "64ffc1ec-7409-4f45-9102-450e835f44df",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17625",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00050",
+      "id": "82f9a971-c084-4393-b0c2-8dfb85bc5d64",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17625",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00128",
+      "id": "53c3e85d-fb8d-4051-8fb5-7d65d912d732",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00107",
+      "id": "45046260-a423-45c2-a0e8-39c636cb7f71",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a17625",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00045",
+      "id": "2efbc7fa-8d11-49d8-be0e-18810fb35e98",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00042",
+      "id": "aa32b0a3-1eb5-4e0b-bd92-c40163106fa4",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00112",
+      "id": "f2724433-111b-467b-89e6-bed15dd05945",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00043",
+      "id": "6be61e85-fa50-4201-a169-e43bdf4e2b30",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00095",
+      "id": "cab907d6-5dcf-4ad5-af36-bde3b8d9c547",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00041",
+      "id": "2601ef4a-d8e7-4c80-885e-835d91f81a99",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a1763f",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00046",
+      "id": "85a135ae-8092-4c58-bb4c-d8321d52785a",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a1763b",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00035",
+      "id": "5819c0eb-d433-439b-9f62-b601e6c1eb41",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175d9",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00034",
+      "id": "ecb80936-060b-457c-8610-da480c0eb900",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175d9",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00036",
+      "id": "46f624bc-fa35-4864-97d3-8d42b98d49c0",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175d9",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00092",
+      "id": "077be725-cc27-4c18-89bc-7dbef4d10136",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00096",
+      "id": "bbceb94c-4e64-4f1e-bb3c-734754b3f409",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175e2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00121",
+      "id": "c04386d5-8864-43bc-823f-068e3e546eec",
+      "measureUnit": "порц",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00027",
+      "id": "0c083d72-d580-4c78-9e23-7ad95487d877",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175a2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00028",
+      "id": "903afe9b-1021-4afc-8d49-8413f15b70dc",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175a2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    },
+    {
+      "sku": "00026",
+      "id": "314b8a15-400e-46d4-8a25-869363d9830f",
+      "measureUnit": "порц",
+      "productCategoryId": "870b661b-8b3c-ecca-0196-3a1dd3a175a2",
+      "paymentSubjectCode": "1",
+      "orderItemType": "Product"
+    }
+  ],
+  "productCategories": [
+    {
+      "name": "Салаты",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a17625"
+    },
+    {
+      "name": "Суп",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a1763b"
+    },
+    {
+      "name": "Фаст-фуд",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a1763f"
+    },
+    {
+      "name": "Боул",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a17590"
+    },
+    {
+      "name": "Бургер",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a1759a"
+    },
+    {
+      "name": "Гиро",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a175a2"
+    },
+    {
+      "name": "Роллы",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a175ac"
+    },
+    {
+      "name": "Лапша",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a175d9"
+    },
+    {
+      "name": "Бар",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a175e2"
+    },
+    {
+      "name": "Пицца",
+      "id": "870b661b-8b3c-ecca-0196-3a1dd3a175fc"
+    }
+  ],
+  "allergenGroups": [
+    {
+      "id": "a6e62638-5428-ab8a-427d-038b55a1375d",
+      "name": "Арахис",
+      "code": "11"
+    },
+    {
+      "id": "1037bb63-afe4-cdf8-f9e8-577ddcfe2777",
+      "name": "Горчица",
+      "code": "9"
+    },
+    {
+      "id": "7cd0f109-4e19-d6b8-9303-36d5dc5f5f99",
+      "name": "Диоксид серы и сульфиты",
+      "code": "14"
+    },
+    {
+      "id": "9504ca68-0a25-69bb-1782-3f46dd10456e",
+      "name": "Клейковина (глютен)",
+      "code": "2"
+    },
+    {
+      "id": "6ddcf737-7ee8-4d90-cabd-87df4d3bceb8",
+      "name": "Лесные орехи",
+      "code": "10"
+    },
+    {
+      "id": "cf5295a0-b0ce-3cfc-ac32-00a27506117d",
+      "name": "Люпин",
+      "code": "6"
+    },
+    {
+      "id": "4d27ddaa-1c35-1a70-fd3a-63c4faaff711",
+      "name": "Моллюски",
+      "code": "8"
+    },
+    {
+      "id": "d15c3f77-8dcd-3cb9-27b8-99363c7fba6a",
+      "name": "Молоко",
+      "code": "7"
+    },
+    {
+      "id": "e8cec001-131e-fe75-85eb-1e04f88a1632",
+      "name": "Ракообразные",
+      "code": "3"
+    },
+    {
+      "id": "5e27fa38-1ce2-3ba3-850e-0541d3246188",
+      "name": "Рыба",
+      "code": "5"
+    },
+    {
+      "id": "a9794be4-88d8-9387-6696-2222ea3b2e85",
+      "name": "Сельдерей",
+      "code": "1"
+    },
+    {
+      "id": "36197570-ea4f-caf8-1ec9-9bc8705abdc3",
+      "name": "Семена кунжута",
+      "code": "12"
+    },
+    {
+      "id": "9ad5d62e-2afc-b9fb-d6be-d604d797a722",
+      "name": "Соевые бобы",
+      "code": "13"
+    },
+    {
+      "id": "327802ea-c3fb-5014-a99e-7aec62dd25cd",
+      "name": "Яйца",
+      "code": "4"
+    }
+  ],
+  "overrideTaxCategories": [],
+  "itemsGroups": [
+    {
+      "id": "bffdef22-8e27-44f1-8d8d-4dec520e52ef",
+      "name": "меню",
+      "items": [
+        {
+          "productId": "8b96a4b3-9758-4731-ac59-637c57c37f29",
+          "name": "GORILLA Mango 0.45",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00073",
+              "menuItemSizeId": "06ece905-a68b-4713-8128-7b26b0dcac2c"
+            }
+          ],
+          "menuItemId": "344e6978-d4ef-4423-8a10-3ac83eb2fdaf"
+        },
+        {
+          "productId": "69a5ae9d-5afb-4a84-ae30-8c75bfb04146",
+          "name": "Адреналин ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 150,
+              "weight": 0,
+              "sku": "00074",
+              "menuItemSizeId": "1fc9185b-db23-4160-9af7-7e68660b3d40"
+            }
+          ],
+          "menuItemId": "51af10c4-b979-4395-aa81-94d2ca03e56c"
+        },
+        {
+          "productId": "4ed2ae84-1b2a-4e9a-80d5-336c87284306",
+          "name": "Айран ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00117",
+              "menuItemSizeId": "6944fd61-c0c1-4913-a0e3-7135d8b03642"
+            }
+          ],
+          "menuItemId": "253e9cfd-166d-4265-a6e0-5b0350cf7da0"
+        },
+        {
+          "productId": "5b82f5f9-78e3-4d2b-8bc8-9938ad717b8f",
+          "name": "Арачанта ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00075",
+              "menuItemSizeId": "3cf191c4-e44b-4dd2-abdf-88d6501943be"
+            }
+          ],
+          "menuItemId": "23c23068-5b81-456c-930a-63b2f622044a"
+        },
+        {
+          "productId": "38901896-f5d1-40b8-b7dc-bb4d925c1be0",
+          "name": "Банког",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00023",
+              "menuItemSizeId": "c82a1f02-45aa-47fd-9dc9-cbaa27a70419"
+            }
+          ],
+          "menuItemId": "9b49ed66-616f-4ff9-ab32-47ef96349a26"
+        },
+        {
+          "productId": "4439a604-5c4e-4bcc-a451-65cee116822e",
+          "name": "Боул с креветкой ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 450,
+              "weight": 0,
+              "sku": "00048",
+              "menuItemSizeId": "2af54e02-cb7c-4a7a-8bfa-5c0013d31d2d"
+            }
+          ],
+          "menuItemId": "3592f693-c8ad-413b-8ed3-86d214bfd8d7"
+        },
+        {
+          "productId": "e7912fae-e9c9-426c-92f3-8cb2a20e34c2",
+          "name": "Боул с курицей ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 400,
+              "weight": 0,
+              "sku": "00047",
+              "menuItemSizeId": "ba7a313a-83ac-4db9-af61-31df54890644"
+            }
+          ],
+          "menuItemId": "49e775ee-9685-44d2-8c71-9ccbce6dfb7d"
+        },
+        {
+          "productId": "140208b0-d7b6-4549-8a9d-703d701342b8",
+          "name": "Боул с лососем ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 450,
+              "weight": 0,
+              "sku": "00049",
+              "menuItemSizeId": "382d433c-d2a3-4ab4-983c-139b8d85419d"
+            }
+          ],
+          "menuItemId": "0e5ca9c7-3245-4adc-a303-bb4ef061a5f7"
+        },
+        {
+          "productId": "6fcc80b6-ddd9-4b39-93ec-f0b1a49193d9",
+          "name": "Бургер куриный ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 350,
+              "weight": 0,
+              "sku": "00032",
+              "menuItemSizeId": "4f3139d2-749d-418b-aff3-8ed428d5636a"
+            }
+          ],
+          "menuItemId": "6f4fea4f-6f5a-46a4-ba33-bcc54ff4e6cb"
+        },
+        {
+          "productId": "4fe591a9-5bd1-40cf-abc3-35a862c5d950",
+          "name": "Бургер мясной",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 350,
+              "weight": 0,
+              "sku": "00033",
+              "menuItemSizeId": "2abb2768-b6c0-48aa-8aa1-8a2d6caa2f7a"
+            }
+          ],
+          "menuItemId": "5eafa864-91fa-44ab-88a1-dff8869c64eb"
+        },
+        {
+          "productId": "cca7f288-8796-4d25-b532-edd968058d4b",
+          "name": "Васаби ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00093",
+              "menuItemSizeId": "53a98873-28de-4856-b635-7e5310363958"
+            }
+          ],
+          "menuItemId": "a179553c-befb-4710-9502-f005dad672ec"
+        },
+        {
+          "productId": "6b654255-87bc-4e7f-a54b-416fd4b703bb",
+          "name": "Гиро классик ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 250,
+              "weight": 0,
+              "sku": "00029",
+              "menuItemSizeId": "84dcde7f-6d59-43f4-a2b7-05c3c634409a"
+            }
+          ],
+          "menuItemId": "f2160a01-cef0-474a-8bf4-11193801afdc"
+        },
+        {
+          "productId": "02e86e82-541d-4b1b-9167-a2231c15d278",
+          "name": "Гиро острый ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 270,
+              "weight": 0,
+              "sku": "00031",
+              "menuItemSizeId": "b87997f8-084c-4fb7-8104-8a2bd548622d"
+            }
+          ],
+          "menuItemId": "18476ca1-6311-478c-a90b-b1bb15a1d281"
+        },
+        {
+          "productId": "9549e88d-274d-4bff-88a7-0ad87531449a",
+          "name": "Гиро сырно-острый ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 300,
+              "weight": 0,
+              "sku": "00111",
+              "menuItemSizeId": "2aceac69-4639-4a4d-88df-9c384f132b76"
+            }
+          ],
+          "menuItemId": "d4d30d72-0aea-4ab5-8b58-e40b3f948f31"
+        },
+        {
+          "productId": "165c3efb-0f90-4621-b6ac-eff15d221579",
+          "name": "Гиро сырный",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 250,
+              "weight": 0,
+              "sku": "00030",
+              "menuItemSizeId": "53ee8efd-b32c-423d-8775-a050d621dcb7"
+            }
+          ],
+          "menuItemId": "d60ed0c1-2a59-4fc4-bfdd-ddce2725ab04"
+        },
+        {
+          "productId": "8ab9d649-1866-420f-8b99-26030cf58ca0",
+          "name": "Горячий мост ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00024",
+              "menuItemSizeId": "12582274-36db-4e6a-83f5-e4035b9513cb"
+            }
+          ],
+          "menuItemId": "2bbfeeb6-250a-4568-99c1-0f9392d58ea6"
+        },
+        {
+          "productId": "9360d4af-dbf5-4c4b-816b-91c72cfcca83",
+          "name": "Денеб 0,5",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 80,
+              "weight": 0,
+              "sku": "00076",
+              "menuItemSizeId": "4e13d5cb-46a4-4300-850f-1fd69ad26923"
+            }
+          ],
+          "menuItemId": "2f4eddd4-e839-4cf0-9077-ffa998193f8c"
+        },
+        {
+          "productId": "c0a9695b-6705-46d7-b0b4-e19e577489a7",
+          "name": "Доставка",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 150,
+              "weight": 0,
+              "sku": "00106",
+              "menuItemSizeId": "3f496961-cd22-4fd5-aaa9-bdcc0770a44f"
+            }
+          ],
+          "menuItemId": "96817e53-bc00-4215-8b5b-09477a3de61f"
+        },
+        {
+          "productId": "13dde1cd-7cbf-4e4b-bb47-75bc2e42cdbc",
+          "name": "Имбирь ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00094",
+              "menuItemSizeId": "47207135-ca9f-446c-a0dd-0c5c41322a51"
+            }
+          ],
+          "menuItemId": "be867ffb-767e-45ca-997e-3ac795f12998"
+        },
+        {
+          "productId": "b5792ba8-6dd5-44c8-818b-302f95fb0879",
+          "name": "Калифорния с крабом ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00103",
+              "menuItemSizeId": "faa0edaf-1ee0-4a90-87bb-5bd7eb113b81"
+            }
+          ],
+          "menuItemId": "1d030620-295d-4f6f-ad2d-183d5b61ad17"
+        },
+        {
+          "productId": "8d5f183e-3503-40e2-8f38-6fc5b842411d",
+          "name": "Картофель по деревенски",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 200,
+              "weight": 0,
+              "sku": "00038",
+              "menuItemSizeId": "727f4450-95db-4ba4-b456-1ae2e7b31b5c"
+            }
+          ],
+          "menuItemId": "205eb0b6-2709-464f-a4d3-4b3314c1c032"
+        },
+        {
+          "productId": "7e62e0cb-59c8-44f4-83bc-bd3b6e63e9cb",
+          "name": "Картофель фри",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 200,
+              "weight": 0,
+              "sku": "00037",
+              "menuItemSizeId": "6f6d7e1c-139f-40d6-b2f8-513fa3537f6b"
+            }
+          ],
+          "menuItemId": "0d4edbd5-010e-41f9-9859-0ee331f078e8"
+        },
+        {
+          "productId": "7fb329cb-ace1-4cf1-86ce-00e886da35e2",
+          "name": "Кинза апельсин ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00126",
+              "menuItemSizeId": "4aae61af-92be-44d7-a89f-53014bb86b15"
+            }
+          ],
+          "menuItemId": "d6e3f8b5-d950-4e8e-8cb7-268a7bcd8f1c"
+        },
+        {
+          "productId": "a139cc70-000e-4db2-ab91-288791ceed51",
+          "name": "Кинза без сахара ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00125",
+              "menuItemSizeId": "76746797-ea0e-4597-a18c-e6e014093e20"
+            }
+          ],
+          "menuItemId": "b655596e-8994-4e73-b7eb-402fb453b186"
+        },
+        {
+          "productId": "60253d8e-e780-401f-be3b-40d236e23b63",
+          "name": "Кинза виноград ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00115",
+              "menuItemSizeId": "7d44df91-aef0-4efd-9a0f-4558132c161e"
+            }
+          ],
+          "menuItemId": "addbf176-aa45-491c-a776-c3700040b07e"
+        },
+        {
+          "productId": "9c4d7779-aa94-4eae-9f28-6d1d4f1d1902",
+          "name": "Кинза гранат",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00116",
+              "menuItemSizeId": "d260a28a-7578-4374-9587-47a30774f254"
+            }
+          ],
+          "menuItemId": "ef8e886a-f575-41ba-9c3c-b44fb9e6fa05"
+        },
+        {
+          "productId": "bc7c602e-a3ad-4323-852e-3c5e141f84c9",
+          "name": "Кинза кола",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00114",
+              "menuItemSizeId": "6e817a3d-89f6-4d82-80a5-2426563b4646"
+            }
+          ],
+          "menuItemId": "600e6944-9ebd-49a1-9eb7-161d56225137"
+        },
+        {
+          "productId": "a013fa45-82d6-4374-9a38-a2891135ec66",
+          "name": "Кинза цитрус",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00113",
+              "menuItemSizeId": "118b3151-129d-4f15-9aef-0dd81441eebe"
+            }
+          ],
+          "menuItemId": "ee277d66-056c-4fe3-8a07-754259588376"
+        },
+        {
+          "productId": "ba320d04-b371-449f-af01-87d54e80dfe8",
+          "name": "Кока кола 1л ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 150,
+              "weight": 0,
+              "sku": "00077",
+              "menuItemSizeId": "43490b0b-30f2-4274-a286-90aa1780603e"
+            }
+          ],
+          "menuItemId": "24da68b4-cda8-4a36-9f23-b09e7b7d0a3e"
+        },
+        {
+          "productId": "19fa037e-937d-4fed-9dc0-94a66d6cc690",
+          "name": "Кока кола ж/б",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00079",
+              "menuItemSizeId": "e113dd42-d150-403c-9702-8011ba658497"
+            }
+          ],
+          "menuItemId": "1739b64d-a540-4220-83be-91c650eff6b7"
+        },
+        {
+          "productId": "5340c017-4800-4de7-9def-8f5fd07011f8",
+          "name": "Коко кола 2л",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 200,
+              "weight": 0,
+              "sku": "00078",
+              "menuItemSizeId": "1136f2b5-d30d-4066-ba66-7b9d3e9e1f24"
+            }
+          ],
+          "menuItemId": "7a1a7596-d709-4ae8-99d4-56baf420c816"
+        },
+        {
+          "productId": "7b5e0f52-e73f-4688-9d98-f18f264c3623",
+          "name": "Кола 1л в подарок",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 0,
+              "weight": 0,
+              "sku": "00124",
+              "menuItemSizeId": "ec5185e0-5053-4172-9e35-94609b304a80"
+            }
+          ],
+          "menuItemId": "703e1c61-2caa-469c-a186-0a07860c7c66"
+        },
+        {
+          "productId": "8eb2f149-189b-449c-bfb1-10dfeb8014bc",
+          "name": "Кола ж/б без сахара ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00127",
+              "menuItemSizeId": "a67c0bab-c95a-4dc8-b5fb-ec55221a9b0a"
+            }
+          ],
+          "menuItemId": "d7cc81e0-b294-4a2d-b725-4ff2f3e3d51b"
+        },
+        {
+          "productId": "3a2fe536-ba9b-4ea9-b77c-ccb4d54880fc",
+          "name": "Колд брю",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 270,
+              "weight": 0,
+              "sku": "00080",
+              "menuItemSizeId": "4485c3ee-2c96-4323-8478-4fac0a2179d5"
+            }
+          ],
+          "menuItemId": "fc4f93f8-cae2-457f-9303-f4c7bcebc697"
+        },
+        {
+          "productId": "8a8d6b1e-ca7d-4607-be6e-b3c672df9893",
+          "name": "Компот Курага ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00081",
+              "menuItemSizeId": "c950b54b-f588-4308-a089-46d01705d507"
+            }
+          ],
+          "menuItemId": "2f77f077-e109-4423-be83-31186cb930c3"
+        },
+        {
+          "productId": "c243fc8b-e54f-4e26-8c67-3ba1f7c13078",
+          "name": "Креветки в кляре ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 500,
+              "weight": 0,
+              "sku": "00039",
+              "menuItemSizeId": "6658ef31-f887-4d6a-8f8d-6406a88e3a86"
+            }
+          ],
+          "menuItemId": "28f5fb2b-24e3-4e40-a475-3d537c66a4c6"
+        },
+        {
+          "productId": "c47c3df2-0480-48f2-b327-26d2c1a20e17",
+          "name": "Крылышки куриные ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 270,
+              "weight": 0,
+              "sku": "00108",
+              "menuItemSizeId": "c1593db7-ce50-4eee-9897-2bf6b21f37db"
+            }
+          ],
+          "menuItemId": "04bc0b09-0057-4e40-8640-14ea7ab5ae00"
+        },
+        {
+          "productId": "596b004e-8116-48e7-b184-2cd4bb0068f1",
+          "name": "Крылышки куриные острые ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 300,
+              "weight": 0,
+              "sku": "00109",
+              "menuItemSizeId": "3f0afff8-3c17-47e5-8d6c-29604745808a"
+            }
+          ],
+          "menuItemId": "b691f5e5-8fd6-43c1-936b-1c1c5c47c087"
+        },
+        {
+          "productId": "fad25edb-11df-4dcc-88bf-350c0a33c378",
+          "name": "Куриные ножки без панировки ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 260,
+              "weight": 0,
+              "sku": "00110",
+              "menuItemSizeId": "3f2625a4-c865-421d-bc2e-516e9d436a4e"
+            }
+          ],
+          "menuItemId": "a2776312-f43e-4881-8363-83706e407a97"
+        },
+        {
+          "productId": "57e0426f-b279-406d-b1b6-4ae76fe71b95",
+          "name": "Липтон 0,5",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00082",
+              "menuItemSizeId": "736df8b8-c710-4806-90e6-919e5447ea85"
+            }
+          ],
+          "menuItemId": "ddc01d38-d0c9-4408-8e3b-d54ad0daf145"
+        },
+        {
+          "productId": "290a2d2c-9a3b-447b-ab45-a5b2383bea17",
+          "name": "Липтон 1л",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 150,
+              "weight": 0,
+              "sku": "00083",
+              "menuItemSizeId": "3f25f032-b6df-48c8-8237-a1aff7bb4906"
+            }
+          ],
+          "menuItemId": "31f3a038-e81b-4837-b965-5c6eddbe785b"
+        },
+        {
+          "productId": "4e7c5162-174d-460d-a616-e468e8aa5895",
+          "name": "Мохито 0,5",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 80,
+              "weight": 0,
+              "sku": "00084",
+              "menuItemSizeId": "777a5c77-b783-46e1-b20d-ec34e510e30d"
+            }
+          ],
+          "menuItemId": "8ebd1e24-67fd-4b17-ace4-76cf94bdcb46"
+        },
+        {
+          "productId": "424e34a5-2076-490d-a79a-72975aa9fcbe",
+          "name": "Наггетсы ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 250,
+              "weight": 0,
+              "sku": "00040",
+              "menuItemSizeId": "e61ffa27-2b90-4f23-ae51-77836a95d406"
+            }
+          ],
+          "menuItemId": "98f09f89-dee1-4517-913a-ad5763100e3a"
+        },
+        {
+          "productId": "e9739da2-94c0-40df-a752-b9a3aeb9a1ce",
+          "name": "Натуральный сок 1л ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 150,
+              "weight": 0,
+              "sku": "00085",
+              "menuItemSizeId": "a5c76ce2-6bd6-47a3-b4b5-db399e2ef836"
+            }
+          ],
+          "menuItemId": "631fd551-0440-4a21-ae66-6378d3da80d9"
+        },
+        {
+          "productId": "0fe3de7b-f511-4e4c-86a3-4c01a9daf828",
+          "name": "Натуральный сок 2л",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 200,
+              "weight": 0,
+              "sku": "00086",
+              "menuItemSizeId": "d602ed78-1471-4698-a8f8-18e5125074bf"
+            }
+          ],
+          "menuItemId": "a2f7ad01-76cc-43b0-a7eb-657ba9c56b73"
+        },
+        {
+          "productId": "02144571-9e15-4dca-bad9-936805a437ed",
+          "name": "Облепиховый 0,3",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00087",
+              "menuItemSizeId": "5baa13ee-13cc-4e62-b7b7-f6ef2de34e2a"
+            }
+          ],
+          "menuItemId": "dc196de5-19c1-4125-9510-11983c0ede18"
+        },
+        {
+          "productId": "5b08a4c4-2453-a7f6-4275-4db8016a2e1f",
+          "name": "Округление в пользу гостя",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "weight": 1000,
+              "sku": "00001",
+              "menuItemSizeId": "1a7a93d0-3d0d-49c8-9947-571b169c9917"
+            }
+          ],
+          "menuItemId": "6e879c8e-21c4-4b33-abe3-5610755a9dc9"
+        },
+        {
+          "productId": "57cf4be9-739b-f21e-7d7d-31f595445ccf",
+          "name": "Округление цены за единицу в пользу гостя",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "weight": 1000,
+              "sku": "00002",
+              "menuItemSizeId": "05def2b3-2b38-4886-a913-44a49430a92e"
+            }
+          ],
+          "menuItemId": "075a52a0-a79e-4911-9060-4574167363de"
+        },
+        {
+          "productId": "a780bfed-d785-4419-be50-8df9c1abffab",
+          "name": "Ореховый соус",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00044",
+              "menuItemSizeId": "5b8add7b-623c-44c2-a778-14038c2170cd"
+            }
+          ],
+          "menuItemId": "1027a512-4172-4529-8d59-2fab58a6a7e1"
+        },
+        {
+          "productId": "b2663aef-dd43-4803-9877-917cdb7123a9",
+          "name": "Палпи 1л",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 150,
+              "weight": 0,
+              "sku": "00088",
+              "menuItemSizeId": "4aea966b-968c-4e13-961d-3cc3e6334352"
+            }
+          ],
+          "menuItemId": "438208d8-4907-4f09-a245-9942cd06bd08"
+        },
+        {
+          "productId": "a2ad271f-59c9-4002-beb6-59efb79e2fd5",
+          "name": "Панко темпура",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00022",
+              "menuItemSizeId": "73367cc8-34a2-461e-8760-02c72246324f"
+            }
+          ],
+          "menuItemId": "cf5207d5-4072-4faf-887b-37398d9f4d67"
+        },
+        {
+          "productId": "48cae714-f696-48c3-998b-b9c5826fa7e8",
+          "name": "Пепси 1л ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 150,
+              "weight": 0,
+              "sku": "00089",
+              "menuItemSizeId": "f19d3d39-1fd4-44de-aa4d-e10479bd9c97"
+            }
+          ],
+          "menuItemId": "b5428838-ad5d-44d3-9af9-a87501e36e25"
+        },
+        {
+          "productId": "0b972382-1ce0-4852-b58e-c489ea2ebffb",
+          "name": "Пепси 2л",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 200,
+              "weight": 0,
+              "sku": "00090",
+              "menuItemSizeId": "38fb912e-9d62-4e88-9ac8-8e3fda79f9db"
+            }
+          ],
+          "menuItemId": "c9099c74-6888-46b0-af8a-74ff7276d2f4"
+        },
+        {
+          "productId": "25f6ed1f-58c2-4ce9-a9e4-bcfc14d93b95",
+          "name": "Пицца 4 сезона",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 530,
+              "weight": 0,
+              "sku": "00072",
+              "menuItemSizeId": "cf89b952-5924-43f7-9267-2d2ebc3d2bd7"
+            }
+          ],
+          "menuItemId": "202eb3c9-3530-43e4-bac9-5c616f835e7c"
+        },
+        {
+          "productId": "2b2c0658-44dc-40d5-a760-43afd8076be5",
+          "name": "Пицца Ассорти ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00105",
+              "menuItemSizeId": "5554c0c3-3f28-4154-91ce-828b0ad78d49"
+            }
+          ],
+          "menuItemId": "8d61da82-bae7-49f2-b386-ccd66aa36999"
+        },
+        {
+          "productId": "d6741b53-419f-4eb3-a747-f9d227d657de",
+          "name": "Пицца Барбекю",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 530,
+              "weight": 0,
+              "sku": "00067",
+              "menuItemSizeId": "14079e09-2f72-42cf-baf2-8c775490aeb2"
+            }
+          ],
+          "menuItemId": "811d5a90-39ed-4490-9a5a-72022cbf718a"
+        },
+        {
+          "productId": "d87dd48e-0ec4-41f6-a5d8-9fd7cc758906",
+          "name": "Пицца Грибная ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00060",
+              "menuItemSizeId": "6c7e4f2c-d09a-4c2e-b458-ab282341b48a"
+            }
+          ],
+          "menuItemId": "30db1b35-f3a5-4ebd-a6db-3bbffeeaa7eb"
+        },
+        {
+          "productId": "e10df0a6-48f8-463a-91ee-5c1972fa3d4b",
+          "name": "Пицца Жульен",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00066",
+              "menuItemSizeId": "f68d0ffc-198c-4ca6-82fd-7cc82d3a8967"
+            }
+          ],
+          "menuItemId": "ef3f8682-1fec-4d9b-8d54-f9f8d45ecdee"
+        },
+        {
+          "productId": "e65e355c-81d6-4813-a0df-442990af0c37",
+          "name": "Пицца Куриная ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00059",
+              "menuItemSizeId": "af5221e3-6659-4cca-9f69-376719f2380d"
+            }
+          ],
+          "menuItemId": "c5e08fbe-bf5f-4a61-9e56-d70c0f9908a9"
+        },
+        {
+          "productId": "eefa7f63-79fa-46fd-95b5-2e97690c6336",
+          "name": "Пицца Курица с грибамии ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00061",
+              "menuItemSizeId": "e2cbbcd1-fe40-4cbd-a76a-f9812d753e1f"
+            }
+          ],
+          "menuItemId": "fb8dbe35-7a7b-416b-bbca-abb90027233c"
+        },
+        {
+          "productId": "dc204347-71ac-4cf1-bd97-bcef3e3608e8",
+          "name": "Пицца Маргарита ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00056",
+              "menuItemSizeId": "fd4e7c62-d423-48dd-90f1-f275f1717b62"
+            }
+          ],
+          "menuItemId": "ef8eee7c-7a05-4c1a-b2df-71b2d292bad7"
+        },
+        {
+          "productId": "8f8c6b03-c253-48b9-abad-6de38c2ce105",
+          "name": "Пицца Мексика (острая)",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00119",
+              "menuItemSizeId": "6e2005eb-cb40-415d-a6fc-1cc8c6a2fadd"
+            }
+          ],
+          "menuItemId": "6b4f56d1-752a-480d-9216-43534384054b"
+        },
+        {
+          "productId": "7e92a1a1-62fc-4726-b7ae-0b4266ee47a5",
+          "name": "Пицца Молодежная ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 500,
+              "weight": 0,
+              "sku": "00120",
+              "menuItemSizeId": "f3337921-f675-4852-9564-d475a598b754"
+            }
+          ],
+          "menuItemId": "08411eb5-aad3-4df7-8254-600a6165670e"
+        },
+        {
+          "productId": "0d579b90-ba06-4e1f-b03b-6f34390e2352",
+          "name": "Пицца Море",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 700,
+              "weight": 0,
+              "sku": "00068",
+              "menuItemSizeId": "4518c8b2-f314-452e-9f0f-2bcaec2c2a82"
+            }
+          ],
+          "menuItemId": "72034d8c-6879-460f-a2ef-37e907bf9ccf"
+        },
+        {
+          "productId": "262a974a-d4a6-4bfd-bc1a-2efdfedd8774",
+          "name": "Пицца Мясная ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00063",
+              "menuItemSizeId": "04b99d1c-eded-4d8f-8ee6-e4f8dde5e6ea"
+            }
+          ],
+          "menuItemId": "584eeddf-a4a0-487d-bfbc-4e13d49416fe"
+        },
+        {
+          "productId": "254a9556-8fbc-4763-a9f9-715d358584f2",
+          "name": "Пицца Ойси ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 700,
+              "weight": 0,
+              "sku": "00071",
+              "menuItemSizeId": "5d13d0ea-793e-436e-9768-0ca6337fa20b"
+            }
+          ],
+          "menuItemId": "1e29907e-afeb-43e6-894a-1e13358ca5c3"
+        },
+        {
+          "productId": "19982c3f-3422-443c-9775-c80803bbf02c",
+          "name": "Пицца Охотничья ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 530,
+              "weight": 0,
+              "sku": "00065",
+              "menuItemSizeId": "21b50422-f8b8-4d8d-8364-a740bcdd241f"
+            }
+          ],
+          "menuItemId": "a61c5d86-2e37-4b11-b245-703beb183e2a"
+        },
+        {
+          "productId": "7fcfd4e8-d85c-4640-9ba5-f6e3cbdcc8e6",
+          "name": "Пицца Пепперони",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00057",
+              "menuItemSizeId": "1ba2078b-e268-41c2-80f4-e994d37a1dae"
+            }
+          ],
+          "menuItemId": "5074b973-3985-413f-b1f2-7cfe2545d541"
+        },
+        {
+          "productId": "278848fa-dd62-4887-833e-4c31c7ab3960",
+          "name": "Пицца Сицилия ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00064",
+              "menuItemSizeId": "8a8290f8-1a67-489d-81a4-30507c1e56b7"
+            }
+          ],
+          "menuItemId": "fa12972b-5560-40c9-b6b7-d5ccb9c12004"
+        },
+        {
+          "productId": "6c883502-3e78-4d7c-97af-cd8a92f04296",
+          "name": "Пицца Турецкая ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 530,
+              "weight": 0,
+              "sku": "00118",
+              "menuItemSizeId": "729e872d-e15f-4d36-9c13-d84f1926445a"
+            }
+          ],
+          "menuItemId": "7790d2de-525c-4554-9dc0-6e6ff3e454ed"
+        },
+        {
+          "productId": "02dd5996-9fda-4e72-a37e-6ee092a72703",
+          "name": "Пицца Цезарь ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00062",
+              "menuItemSizeId": "133db910-00be-4662-83de-185a16981b6f"
+            }
+          ],
+          "menuItemId": "0c08de8a-8377-4fb1-a7d3-bf26fafa2fe1"
+        },
+        {
+          "productId": "a6fcd44f-00a8-4f02-a21a-261da1eb2454",
+          "name": "Пицца Четыре сыра ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00058",
+              "menuItemSizeId": "c7e42180-8e22-4022-b1a2-93f02d37daaf"
+            }
+          ],
+          "menuItemId": "17c9d1e1-1603-41f2-a4e7-a951d8821534"
+        },
+        {
+          "productId": "5e0e5aa9-938f-491f-90e6-ea4412f4aa77",
+          "name": "Пицца с креветками ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 700,
+              "weight": 0,
+              "sku": "00070",
+              "menuItemSizeId": "b807b71a-6079-4647-8914-4518c7c6ff37"
+            }
+          ],
+          "menuItemId": "f680c2db-5f2a-4331-a684-7462a00f60bf"
+        },
+        {
+          "productId": "f6025eb3-db8e-4bed-b993-32dab011355a",
+          "name": "Пицца с лососем ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 700,
+              "weight": 0,
+              "sku": "00069",
+              "menuItemSizeId": "36d635db-390c-466c-891d-5897bd77b7fb"
+            }
+          ],
+          "menuItemId": "4134ad8c-834b-40dc-8f9c-06fcf2fd9a3a"
+        },
+        {
+          "productId": "8d651df7-82b5-4809-bb9c-a7b331aefbe0",
+          "name": "Ролл Аляска",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 420,
+              "weight": 0,
+              "sku": "00010",
+              "menuItemSizeId": "9ffe7526-7c06-4b57-ab2f-36b79583f10f"
+            }
+          ],
+          "menuItemId": "97439dd3-ac43-47aa-8563-13d0f6207587"
+        },
+        {
+          "productId": "00d3dbf3-800f-4f49-bda5-3ce2f629e345",
+          "name": "Ролл Бакинский вечер ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00014",
+              "menuItemSizeId": "a82c4d5b-db23-4988-b6cb-e075f1f81bc5"
+            }
+          ],
+          "menuItemId": "dcd01c3e-978a-4353-b450-90afbe71ec1f"
+        },
+        {
+          "productId": "b0c703c7-c7e8-4b01-9e39-028ee138bdb7",
+          "name": "Ролл Бешеный лосось ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00013",
+              "menuItemSizeId": "a89accef-1e82-48ba-a571-8e324d0a94b4"
+            }
+          ],
+          "menuItemId": "527480aa-3365-4556-bec4-23af63c81c1e"
+        },
+        {
+          "productId": "fba198e8-ac4b-4033-8edd-632e0ceb2287",
+          "name": "Ролл Горячая Филадельфия",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00021",
+              "menuItemSizeId": "2350f15c-44bd-4406-9d11-bcf322bc136e"
+            }
+          ],
+          "menuItemId": "a1a8a9db-2165-4a49-a7c2-995bd3e0852f"
+        },
+        {
+          "productId": "3f9a83b3-8284-4981-8083-3a1a8c3b421c",
+          "name": "Ролл Горячая калифорния ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00019",
+              "menuItemSizeId": "9ff25104-b079-42e9-8f66-d93bca47e2a1"
+            }
+          ],
+          "menuItemId": "ac6e1343-d0c0-4ca4-a9c0-0407a14206b2"
+        },
+        {
+          "productId": "ccb264d0-53d4-430b-b6ce-c01f38c664e5",
+          "name": "Ролл Горячий шик",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00018",
+              "menuItemSizeId": "5c28e529-813b-4fae-ad94-6a351daeb015"
+            }
+          ],
+          "menuItemId": "bb60451a-f9af-4c1a-8d20-177e2d9c829b"
+        },
+        {
+          "productId": "949496a0-e331-47f8-ac81-170ed7263966",
+          "name": "Ролл Запеченная Калифорния ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 500,
+              "weight": 0,
+              "sku": "00123",
+              "menuItemSizeId": "a26b8be6-b028-4713-9170-2f653b072fa6"
+            }
+          ],
+          "menuItemId": "a0e48387-c178-4fd6-9bba-e2224d3713ab"
+        },
+        {
+          "productId": "bb4cd53e-238e-4502-b708-b39456db6bb7",
+          "name": "Ролл Запеченный цезарь",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 520,
+              "weight": 0,
+              "sku": "00025",
+              "menuItemSizeId": "f59729fa-e06c-44a3-accb-b0daec7bce73"
+            }
+          ],
+          "menuItemId": "4da902c2-a8a4-4a29-a841-40db450a1a00"
+        },
+        {
+          "productId": "9d6b44b0-62e9-449c-921b-649e519a6754",
+          "name": "Ролл Запеченый спайси ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 500,
+              "weight": 0,
+              "sku": "00122",
+              "menuItemSizeId": "1682cabb-b17b-4240-8182-6c074bdfeb17"
+            }
+          ],
+          "menuItemId": "f844823b-4b11-43d7-9882-0182ed2a91d4"
+        },
+        {
+          "productId": "685468c5-3f0e-4f29-992a-f15008bcea64",
+          "name": "Ролл Император ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00011",
+              "menuItemSizeId": "dc3aab8e-cefd-4919-bc30-cc436c04354d"
+            }
+          ],
+          "menuItemId": "3512a699-4e7b-4643-a4a6-35dee0165eef"
+        },
+        {
+          "productId": "60c619a3-6710-4903-9516-5724e099daf0",
+          "name": "Ролл Калифорния с креветкой ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00005",
+              "menuItemSizeId": "15bf45eb-99d5-47aa-ac55-f89b2c2c3b64"
+            }
+          ],
+          "menuItemId": "218ca4a1-4869-47d8-8a60-33b67e8f4793"
+        },
+        {
+          "productId": "818361e1-dda6-4838-aa7b-7293309f5e50",
+          "name": "Ролл Калифорния с лососем ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00006",
+              "menuItemSizeId": "df9affaf-11c5-4e01-9bab-4dc91d068ae8"
+            }
+          ],
+          "menuItemId": "6e997f9d-9586-4cfc-aa2a-55ea21d58c5a"
+        },
+        {
+          "productId": "17eec422-c9ef-4795-964b-abf6e8244e2e",
+          "name": "Ролл Канада ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 530,
+              "weight": 0,
+              "sku": "00009",
+              "menuItemSizeId": "235d165a-c5b3-4a44-8e63-b2445bc48423"
+            }
+          ],
+          "menuItemId": "1ad2b074-e6ac-4a40-aff3-d890ce303331"
+        },
+        {
+          "productId": "02ab1581-b828-4a04-ab5c-64c889d1626d",
+          "name": "Ролл Ойси ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00003",
+              "menuItemSizeId": "e0828510-da82-4719-932f-cbab91a334d1"
+            }
+          ],
+          "menuItemId": "fd909702-5c90-4e85-8a8e-9d1c3e57e45d"
+        },
+        {
+          "productId": "dda46d2a-82e6-4fcd-83ab-cf4d57b55b7b",
+          "name": "Ролл Осака",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00104",
+              "menuItemSizeId": "0cb3ca98-9c14-48b6-bb8b-5447f8b53967"
+            }
+          ],
+          "menuItemId": "77457bb4-272a-4ac4-9e39-60ce02670caa"
+        },
+        {
+          "productId": "e0db6f05-4187-4f13-8010-ed133d74a050",
+          "name": "Ролл Стамбульская ночь ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00015",
+              "menuItemSizeId": "852abfb3-e34b-47a9-b902-9384f065f1bb"
+            }
+          ],
+          "menuItemId": "8a4b3d07-2f47-4a61-b583-50445146f4d2"
+        },
+        {
+          "productId": "34437af3-9c99-4ab2-a288-d5043ce271b7",
+          "name": "Ролл Филадельфия ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00004",
+              "menuItemSizeId": "b7c134c1-56ac-483e-877f-44c351700f00"
+            }
+          ],
+          "menuItemId": "dd9b1a7c-1e91-40ef-9dd4-76ff5d7ce5f9"
+        },
+        {
+          "productId": "0c2ea25c-a1b1-4d7a-86c1-fadb3e1cd062",
+          "name": "Ролл Филадельфия шик",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00008",
+              "menuItemSizeId": "f4dc7a5e-9a04-4888-9f41-3cc33d173264"
+            }
+          ],
+          "menuItemId": "a4f447c9-01ab-485b-bf52-473dec6e843e"
+        },
+        {
+          "productId": "f0890e42-dcc1-4db6-a245-9ff916423aff",
+          "name": "Ролл Фуджи ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00012",
+              "menuItemSizeId": "dc3e431b-ccef-43c8-a3aa-a1012d92d857"
+            }
+          ],
+          "menuItemId": "ce6b3fb0-3518-48af-b11e-3f905562e580"
+        },
+        {
+          "productId": "69c20b46-a73e-4994-b5b4-9eb844a15af9",
+          "name": "Ролл Цезарь с креветкой ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00017",
+              "menuItemSizeId": "dbb2a9f1-ee1c-42f1-a9e8-16de10dc84b2"
+            }
+          ],
+          "menuItemId": "bc2c793a-91da-42fe-ad4f-1b1dd3a83b03"
+        },
+        {
+          "productId": "3443ba5d-ee00-41d2-85d9-1119b07ab1e4",
+          "name": "Ролл Цезарь с курицей ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 380,
+              "weight": 0,
+              "sku": "00016",
+              "menuItemSizeId": "bbc18abe-9f2b-4b9e-a643-f5bd892cf3eb"
+            }
+          ],
+          "menuItemId": "b4f393eb-9d18-4c24-81af-888fead3fb59"
+        },
+        {
+          "productId": "1dc704e9-0d14-4c74-93f3-0ad8033cba9e",
+          "name": "Ролл Япоша",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 430,
+              "weight": 0,
+              "sku": "00020",
+              "menuItemSizeId": "56c19b9a-48ba-4ff0-8896-cf366bb1925b"
+            }
+          ],
+          "menuItemId": "dd26f1a4-48ce-45d4-8f42-d2be75f323f3"
+        },
+        {
+          "productId": "ec521993-9625-4e9d-b647-13f09c577dcc",
+          "name": "СССР",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 80,
+              "weight": 0,
+              "sku": "00091",
+              "menuItemSizeId": "bc9a52b0-4275-4920-a1e4-4c173b48baaa"
+            }
+          ],
+          "menuItemId": "eb80c7b7-41de-4703-b833-94304ca7202a"
+        },
+        {
+          "productId": "62f14470-ccfb-4051-9a9b-554228d62352",
+          "name": "Салат Греческий ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 350,
+              "weight": 0,
+              "sku": "00052",
+              "menuItemSizeId": "986f0366-19ae-43d4-8972-5a41a1eda6bf"
+            }
+          ],
+          "menuItemId": "feeb7d4c-adba-44f0-bfe2-5f445f990671"
+        },
+        {
+          "productId": "1673390c-fc02-4a42-9b9e-70b11f88aea7",
+          "name": "Салат Классический",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 300,
+              "weight": 0,
+              "sku": "00053",
+              "menuItemSizeId": "e9ec00d0-7486-471f-8d7c-c3910b61a607"
+            }
+          ],
+          "menuItemId": "da665929-5e43-4ce6-96fb-bed19a51c896"
+        },
+        {
+          "productId": "b5958cca-f245-491e-bba8-e99f5f0d4290",
+          "name": "Салат Креветки с авокадо ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 390,
+              "weight": 0,
+              "sku": "00054",
+              "menuItemSizeId": "a26f1b46-96cc-4f5d-ad6e-d1d5dfd9c506"
+            }
+          ],
+          "menuItemId": "e2b44065-6c45-4574-8282-177153b9961f"
+        },
+        {
+          "productId": "64ffc1ec-7409-4f45-9102-450e835f44df",
+          "name": "Салат Цезарь с креветкой ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 350,
+              "weight": 0,
+              "sku": "00051",
+              "menuItemSizeId": "3763c3dc-2942-40e1-b1bf-65fe89e750a8"
+            }
+          ],
+          "menuItemId": "e4a06069-be49-4e05-87b0-1b52650d6b5f"
+        },
+        {
+          "productId": "82f9a971-c084-4393-b0c2-8dfb85bc5d64",
+          "name": "Салат Цезарь с курицей ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 320,
+              "weight": 0,
+              "sku": "00050",
+              "menuItemSizeId": "de49425e-456b-4204-adc2-5260de82df47"
+            }
+          ],
+          "menuItemId": "a2ce8eba-573d-4d90-b2da-d7891d7f1d02"
+        },
+        {
+          "productId": "53c3e85d-fb8d-4051-8fb5-7d65d912d732",
+          "name": "Салат Цезарь с курицей в подарок",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 0,
+              "weight": 0,
+              "sku": "00128",
+              "menuItemSizeId": "45af4851-522a-44ed-896d-552b980ff5b8"
+            }
+          ],
+          "menuItemId": "f5f22842-dc17-4bf8-accb-ba9094067e68"
+        },
+        {
+          "productId": "45046260-a423-45c2-a0e8-39c636cb7f71",
+          "name": "Салат с хрустящими баклажанами ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 380,
+              "weight": 0,
+              "sku": "00107",
+              "menuItemSizeId": "833ff230-21cb-41e3-ac5f-014b0d220236"
+            }
+          ],
+          "menuItemId": "f1cde6a3-b289-40d6-9b49-2ce1741f1228"
+        },
+        {
+          "productId": "2efbc7fa-8d11-49d8-be0e-18810fb35e98",
+          "name": "Соевый соус ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00045",
+              "menuItemSizeId": "68f6f19c-5540-4dc3-9edd-ffa5182d35b3"
+            }
+          ],
+          "menuItemId": "0fcd1afc-7e42-488d-80e4-be4110abd8fc"
+        },
+        {
+          "productId": "aa32b0a3-1eb5-4e0b-bd92-c40163106fa4",
+          "name": "Соус кетчуп ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00042",
+              "menuItemSizeId": "ec4dce98-5eb3-4ab5-b44f-6c8c16feda25"
+            }
+          ],
+          "menuItemId": "2accd97a-694e-45b9-960a-4b5ed8def5cc"
+        },
+        {
+          "productId": "f2724433-111b-467b-89e6-bed15dd05945",
+          "name": "Соус сырно-халапеньо",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00112",
+              "menuItemSizeId": "de3bc8dc-26ff-4f57-a90d-a4a1aec2122e"
+            }
+          ],
+          "menuItemId": "74c85385-8cb9-4efd-9efb-16793e418e01"
+        },
+        {
+          "productId": "6be61e85-fa50-4201-a169-e43bdf4e2b30",
+          "name": "Соус сырный ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00043",
+              "menuItemSizeId": "46615322-7500-4923-b4ac-1250ffc1c1a2"
+            }
+          ],
+          "menuItemId": "3d321a8b-8c14-4042-a6a3-50be7e8d0244"
+        },
+        {
+          "productId": "cab907d6-5dcf-4ad5-af36-bde3b8d9c547",
+          "name": "Спайси Соус ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00095",
+              "menuItemSizeId": "963d079b-c08d-4c30-b441-6743b68d571a"
+            }
+          ],
+          "menuItemId": "51b00425-5c3a-4420-9d2a-c100ca800b3f"
+        },
+        {
+          "productId": "2601ef4a-d8e7-4c80-885e-835d91f81a99",
+          "name": "Стрипсы",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 280,
+              "weight": 0,
+              "sku": "00041",
+              "menuItemSizeId": "b482424c-03f0-419b-9bbc-e63c8fc5ac81"
+            }
+          ],
+          "menuItemId": "80505506-e889-49c1-876f-4ade4a063931"
+        },
+        {
+          "productId": "85a135ae-8092-4c58-bb4c-d8321d52785a",
+          "name": "Суп Том Ям ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 550,
+              "weight": 0,
+              "sku": "00046",
+              "menuItemSizeId": "f7936cc2-812b-4079-ab74-778d4c5ee75b"
+            }
+          ],
+          "menuItemId": "9731c3f7-97a0-4872-8c75-858e3ff93f7d"
+        },
+        {
+          "productId": "5819c0eb-d433-439b-9f62-b601e6c1eb41",
+          "name": "Удон с креветкой ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 450,
+              "weight": 0,
+              "sku": "00035",
+              "menuItemSizeId": "5bfb3b7d-71ab-4867-8e8c-2316af55d16b"
+            }
+          ],
+          "menuItemId": "cda16028-b2a4-4933-a425-a04f67c4ca25"
+        },
+        {
+          "productId": "ecb80936-060b-457c-8610-da480c0eb900",
+          "name": "Удон с курицей ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 400,
+              "weight": 0,
+              "sku": "00034",
+              "menuItemSizeId": "6318c59b-d3b4-416c-9411-fb2c495e2da4"
+            }
+          ],
+          "menuItemId": "913b517c-6901-4cdc-be23-df0f45194567"
+        },
+        {
+          "productId": "46f624bc-fa35-4864-97d3-8d42b98d49c0",
+          "name": "Фетучини",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 420,
+              "weight": 0,
+              "sku": "00036",
+              "menuItemSizeId": "23b4cf92-2694-4090-b40c-cdc9987e5550"
+            }
+          ],
+          "menuItemId": "f318fbc5-4c28-487a-b4c6-68eda45c84a0"
+        },
+        {
+          "productId": "077be725-cc27-4c18-89bc-7dbef4d10136",
+          "name": "Флэш 0,5",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 100,
+              "weight": 0,
+              "sku": "00092",
+              "menuItemSizeId": "bf76b16c-0ab3-4487-8410-ddc63a3bdeb0"
+            }
+          ],
+          "menuItemId": "8033d29f-879e-4eb1-a830-630adae0178e"
+        },
+        {
+          "productId": "bbceb94c-4e64-4f1e-bb3c-734754b3f409",
+          "name": "Халапенью ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 50,
+              "weight": 0,
+              "sku": "00096",
+              "menuItemSizeId": "514eba48-c9db-483e-bba8-4884ab171a1a"
+            }
+          ],
+          "menuItemId": "cb691692-b8bf-41e1-8504-9b01fa98714d"
+        },
+        {
+          "productId": "c04386d5-8864-43bc-823f-068e3e546eec",
+          "name": "Холодный ролл Цезарь ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 480,
+              "weight": 0,
+              "sku": "00121",
+              "menuItemSizeId": "ab454c3b-8288-4f64-8acf-043673faef10"
+            }
+          ],
+          "menuItemId": "5c54b78d-c8d6-4c5e-952d-19a7e1f69bc8"
+        },
+        {
+          "productId": "0c083d72-d580-4c78-9e23-7ad95487d877",
+          "name": "Шаурма в булке",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 180,
+              "weight": 0,
+              "sku": "00027",
+              "menuItemSizeId": "cdc45bb2-db06-42fe-aca9-c818d585ffc1"
+            }
+          ],
+          "menuItemId": "c60d6019-942a-4d52-9f62-0fe600141acd"
+        },
+        {
+          "productId": "903afe9b-1021-4afc-8d49-8413f15b70dc",
+          "name": "Шаурма в тандыре ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 180,
+              "weight": 0,
+              "sku": "00028",
+              "menuItemSizeId": "8903b152-db6f-4ad1-afa1-170db5e169f7"
+            }
+          ],
+          "menuItemId": "103633e8-638e-4f7b-bacb-8380723e6450"
+        },
+        {
+          "productId": "314b8a15-400e-46d4-8a25-869363d9830f",
+          "name": "Шаурма куриная ",
+          "sizePrices": [
+            {
+              "sizeName": "",
+              "isDefault": true,
+              "price": 180,
+              "weight": 0,
+              "sku": "00026",
+              "menuItemSizeId": "44c5949b-077c-4b19-b3ac-ceecf9866b77"
+            }
+          ],
+          "menuItemId": "d820e4ad-0fe9-4e2d-b435-31811af09dff"
+        }
+      ]
+    }
+  ]
+}

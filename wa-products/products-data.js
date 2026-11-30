@@ -1,0 +1,33 @@
+window.MENU = [{
+  id: 'whatsapp',
+  title: 'WhatsApp каталог',
+  items: [
+    { title: "Цезарь с курицей", desc: "Рис, нори, сыр моцарелла, куриное филе, помидоры, листья салата, сухари, кляр.", price: 380, image: "/most-rest/wa-products/images/001.jpg" },
+    { title: "Филадельфия", desc: "Рис, нори, творожный сыр, лосось.", price: 430, image: "/most-rest/wa-products/images/002.jpg" },
+    { title: "Ойси", desc: "Рис, нори, творожный сыр, огурцы, креветка, лосось, икра , лук.", price: 480, image: "/most-rest/wa-products/images/003.jpg" },
+    { title: "Филадельфия «Шик»", desc: "Рис, нори, творожный сыр, соус унаги, огурцы, лосось.", price: 430, image: "/most-rest/wa-products/images/004.jpg" },
+    { title: "Стамбульская ночь", desc: "Рис, нори, творожный сыр, лосось, огурцы, икра(красная), соус спайси, икра(черная).", price: 430, image: "/most-rest/wa-products/images/005.jpg" },
+    { title: "Фуджи", desc: "Рис,нори, творожный сыр, огурцы, угорь, лосось, соус унаги, соус кимчи, кунжут.", price: 480, image: "/most-rest/wa-products/images/006.jpg" },
+    { title: "Аляска", desc: "Рис, нори, творожный сыр, огурцы, лосось, кунжут.", price: 420, image: "/most-rest/wa-products/images/007.jpg" },
+    { title: "Бакинский вечер", desc: "Рис, нори, творожный сыр, огурцы, креветки, икра(черная), соус унаги, спайси, икра(красная).", price: 430, image: "/most-rest/wa-products/images/008.jpg" },
+    { title: "Осака", desc: "Рис, нори, творожный сыр, огурцы, лосось, снежный краб, соус спайси, кимчи, кунжут.", price: 430, image: "/most-rest/wa-products/images/009.jpg" },
+    { title: "Калифорния с лососем", desc: "Рис, нори, майонез, огурцы, лосось, икра.", price: 430, image: "/most-rest/wa-products/images/010.jpg" },
+    { title: "Калифорния с креветкой", desc: "Рис, нори, майонез, огурцы, креветки, икра.", price: 430, image: "/most-rest/wa-products/images/011.jpg" },
+    { title: "Калифорния с крабом", desc: "Рис, нори, майонез, огурцы, краб, икра.", price: 430, image: "/most-rest/wa-products/images/012.jpg" },
+    { title: "Император", desc: "Рис,нори,майонез,огурцы, лосось, икра, творожный сыр.", price: 430, image: "/most-rest/wa-products/images/013.jpg" },
+    { title: "Канада", desc: "Рис, нори, творожный сыр, огурцы, лосось, угорь, соус унаги, кунжут.", price: 530, image: "/most-rest/wa-products/images/014.jpg" },
+    { title: "Бешеный лосось", desc: "Рис, нори, спайси соус, лосось, огурцы, икра, творожный сыр, унаги, кунжут.", price: 430, image: "/most-rest/wa-products/images/015.jpg" },
+    { title: "Панко темпура", desc: "Рис, нори, творожный сыр, лосось , икра, огурцы, сухари, кляр.", price: 430, image: "/most-rest/wa-products/images/016.jpg" },
+    { title: "Цезарь с креветкой", desc: "Рис, нори, творожный сыр, креветки, кимчи, огурцы, листья салата, кляр, сухари.", price: 430, image: "/most-rest/wa-products/images/017.jpg" },
+    { title: "Япоша", desc: "Рис, нори, творожный сыр, лосось, икра, огурцы, кляр, сухари.", price: 430, image: "/most-rest/wa-products/images/018.jpg" },
+    { title: "Бангкок", desc: "Рис, нори, креветки, кляр, сухари, кляр, спайси соус.", price: 430, image: "/most-rest/wa-products/images/019.jpg" },
+    { title: "Горячая Филадельфия", desc: "Рис, нори, творожный сыр , лосось , сухари, кляр, спайси соус.", price: 430, image: "/most-rest/wa-products/images/020.jpg" },
+    { title: "Горячая калифорния", desc: "Рис, нори, творожный сыр, огурцы,лосось, сухари, кляр, соус унаги, икра.", price: 430, image: "/most-rest/wa-products/images/021.jpg" },
+    { title: "Горячий Шик", desc: "Рис, нори, творожный сыр, огурцы, лосось, соус спайси, соус унаги, сухари, кляр, икра.", price: 430, image: "/most-rest/wa-products/images/022.jpg" },
+    { title: "Запеченный  Цезарь с курицей", desc: "Рис, нори, сыр , куриное филе, помидоры, листья салата, сухари, кляр. Запекается под сыром.", price: 520, image: "/most-rest/wa-products/images/023.jpg" },
+    { title: "Горячий Мост", desc: "Рис,икра,нори,творожный сыр,огурцы,креветка,спайси соус.", price: 430, image: "/most-rest/wa-products/images/024.jpg" },
+    { title: "Холодный «Цезарь»", desc: "Рис,нори,помидоры,курица,листья салата,сыр творожный,соус унаги ,пармезан", price: 480, image: "/most-rest/wa-products/images/025.jpg" },
+    { title: "Запеченный Спайси", desc: "Рис,нори,курица,соус цезарь,помидоры,листья салата,кляр ,сухари,Спайси шапочка", price: 500, image: "/most-rest/wa-products/images/026.jpg" },
+    { title: "Запеченная Калифорния", desc: "Рис,нори,майонез,лосось,огурец,икра,запекается под сыром", price: 500, image: "/most-rest/wa-products/images/027.jpg" }
+  ]
+}];
