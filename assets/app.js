@@ -161,7 +161,7 @@
 
     $('#footerCopyright').textContent = '© ' + (cfg.year || new Date().getFullYear()) + ' ' + (cfg.name || 'Мост') + '. Все права защищены.';
 
-    $('#footerLinks').innerHTML = menu.slice(0, 8).map(function (cat) {
+    $('#footerLinks').innerHTML = menu.map(function (cat) {
       return '<a href="#' + esc(cat.id) + '">' + esc(cat.title) + '</a>';
     }).join('');
 
@@ -257,14 +257,29 @@
     });
   }
 
-  function setupObserver() {
-    if (!('IntersectionObserver' in window)) return;
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) setActiveNav(entry.target.id);
-      });
-    }, { rootMargin: '-130px 0px -60% 0px', threshold: 0 });
-    $$('.cat-section').forEach(function (section) { observer.observe(section); });
+  function syncActiveNav() {
+    var sections = $$('.cat-section');
+    if (!sections.length) return;
+
+    var headerHeight = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 90;
+    var active = sections[0];
+    sections.forEach(function (section) {
+      if (section.getBoundingClientRect().top <= headerHeight + 24) active = section;
+    });
+    if (document.body.scrollHeight > window.innerHeight + 20 &&
+        window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) {
+      active = sections[sections.length - 1];
+    }
+    setActiveNav(active.id);
+
+    var list = $('#catNavList');
+    var link = list && list.querySelector('[data-nav="' + active.id + '"]');
+    if (!list || !link) return;
+    var listBox = list.getBoundingClientRect();
+    var linkBox = link.getBoundingClientRect();
+    var left = linkBox.left - listBox.left + list.scrollLeft;
+    var target = left - (list.clientWidth - link.offsetWidth) / 2;
+    list.scrollTo({ left: Math.max(0, target), behavior: 'smooth' });
   }
 
   function goToSection(id) {
@@ -657,9 +672,17 @@
       else closeMobile();
     });
 
+    var scrollTicking = false;
     window.addEventListener('scroll', function () {
       $('#header').classList.toggle('scrolled', window.scrollY > 60);
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(function () {
+        syncActiveNav();
+        scrollTicking = false;
+      });
     }, { passive: true });
+    window.addEventListener('resize', syncActiveNav);
   }
 
   /* =========================================================
@@ -667,7 +690,10 @@
      ========================================================= */
   fillStatic();
   renderMenu();
-  setupObserver();
   renderCart();
   bindEvents();
+  syncActiveNav();
+  if (location.hash && document.getElementById(location.hash.slice(1))) {
+    setTimeout(function () { goToSection(location.hash.slice(1)); }, 0);
+  }
 })();
